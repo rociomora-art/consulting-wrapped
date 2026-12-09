@@ -265,6 +265,8 @@ const ASSETS = {
     demoVibecoding: 'assets/logos y presentaciones/demo_vibecoding.jpg',
     demoArtetalkPalacios: 'assets/logos y presentaciones/ARTETALK (PALACIOS).png',
     demoGrid2027: 'assets/logos y presentaciones/demo_grid_2027.jpg',
+    demoDataStrategy: 'assets/logos y presentaciones/demo_data_strategy.jpg',
+    demoLarrainVialMdm: 'assets/logos y presentaciones/demo_larrainvial_mdm.jpg',
   },
   personas: {
     camilo: 'assets/personas/Camilo.jpg',
@@ -282,6 +284,7 @@ const ASSETS = {
     joaquinRuiz: 'assets/personas/Joaquin_Ruiz.jpg',
     simonCelis: 'assets/personas/Simon_Celis.png',
     simonVelasco: 'assets/personas/Simon_Velasco.png',
+    joseGuzman: 'assets/personas/Jose_Guzman.png',
   },
   sounds: {
     pop: 'assets/sonidos/pop.wav',
@@ -342,7 +345,7 @@ const WRAPPED_DATA = {
         label: 'Sesiones de Chapter',
         sublabel: 'Instancia quincenal dedicada al equipo de Consulting (Sep 2026 – Ene 2027)',
         accent: 'from-[#E6007E] to-[#8B5CF6]',
-        tags: ['5 Realizadas', '3 Próximamente (TBD)'],
+        tags: ['6 Realizadas', '2 Próximamente (TBD)'],
       },
       {
         id: 'speakers',
@@ -356,13 +359,13 @@ const WRAPPED_DATA = {
       },
       {
         id: 'cases',
-        value: 4,
+        value: 6,
         prefix: '',
         suffix: '',
         label: 'Pitch your project',
         sublabel: 'Presentaciones de casos reales y herramientas tácticas en vivo al Chapter',
         accent: 'from-[#3B82F6] to-[#06B6D4]',
-        tags: ['1. Cencosud', '2. Carozzi', '3. Vibecoding', '4. Palacio de Hierro'],
+        tags: ['1. Cencosud', '2. Carozzi', '3. Vibecoding', '4. Palacio de Hierro', '5. Data Strategy', '6. LarrainVial (MDM)'],
       },
       {
         id: 'evolution',
@@ -410,7 +413,7 @@ const WRAPPED_DATA = {
     },
     pitchBanner: {
       badge: 'Pitch your project',
-      projectsList: '1. Cencosud · 2. Carozzi · 3. Vibecoding · 4. Palacio de Hierro',
+      projectsList: '1. Cencosud · 2. Carozzi · 3. Vibecoding · 4. Palacio de Hierro · 5. Data Strategy · 6. MDM en LarrainVial',
     },
   },
 
@@ -492,6 +495,20 @@ const WRAPPED_DATA = {
         photo: ASSETS.personas.joaquinRuiz,
       },
       {
+        id: 'valentina-gana',
+        name: 'Valentina Gana',
+        role: 'Guía del consultor para Data Strategy',
+        sessionTag: '04/12 · Guía Data Strategy',
+        photo: ASSETS.personas.valentinaGana,
+      },
+      {
+        id: 'jose-guzman',
+        name: 'José Guzmán',
+        role: 'MDM en LarrainVial · Valor Técnico y Negocio',
+        sessionTag: '04/12 · MDM en LarrainVial',
+        photo: ASSETS.personas.joseGuzman,
+      },
+      {
         id: 'team-palacio',
         name: 'Team Palacio de Hierro',
         role: 'Diego Bendicho, Iñaki, Isabela, Inés, Simón Celis & Simón Velasco',
@@ -520,8 +537,8 @@ const WRAPPED_DATA = {
         id: 'apoyos',
         name: 'Equipo de Apoyos',
         initials: 'AP',
-        role: 'Co-construcción Portal de Diagnóstico',
-        sessionTag: '04/12 · Diagnóstico (TBD)',
+        role: 'Co-construcción Guía Data Strategy & Toolkit',
+        sessionTag: '04/12 · Guía Data Strategy',
         gradient: 'from-[#3B82F6] to-[#06B6D4]',
       },
     ] as SpeakerItem[],
@@ -744,7 +761,6 @@ const WRAPPED_DATA = {
         monthLabel: 'NOVIEMBRE 2026',
         status: 'completed',
         statusBadge: 'Realizada',
-        isCurrentMarkerAfter: true,
         title: 'Nuevo Consulting Grid 2027',
         subtitle: 'Evolución a 15 skills, 7 categorías, 60 puntos máximos y 24 nuevos badges (Joaquín Ruíz y Camilo)',
         summary:
@@ -785,37 +801,96 @@ const WRAPPED_DATA = {
         accentColor: '#E6007E',
       },
       {
-        id: '04-12-diagnostico',
+        id: '04-12-data-strategy',
         date: '04/12',
         monthLabel: 'DICIEMBRE 2026',
-        status: 'tbd',
-        statusBadge: 'Próximamente · TBD',
-        title: 'Herramienta de Diagnóstico',
-        subtitle: 'Portal que construye RFI + Diagnóstico + Entregable de Roadmap (Valentina Gana + Apoyos)',
+        status: 'completed',
+        statusBadge: 'Realizada',
+        title: 'Guía Data Strategy — Valentina Gana',
+        subtitle: 'Guía del consultor para proyectos de Data Strategy & Roadmap (~12 semanas) bajo el estándar Artefact',
         summary:
-          'Sesión programada (TBD): Valentina Gana y el equipo de apoyos presentarán el portal integral que automatiza desde la creación del RFI hasta el diagnóstico de madurez y el entregable final de Roadmap.',
+          'Estandarización de la metodología, herramientas y buenas prácticas para ejecutar proyectos de Data Strategy & Roadmap (~12 semanas) en menos tiempo. Tras probar una suite integrada en un proyecto Probono (agosto–octubre), el enfoque evolucionó hacia piezas modulares (Skills, HTMLs y Templates) para eliminar fricciones en la adopción, facilitar el mantenimiento y permitir su reutilización.',
         gif: ASSETS.gifs.dicDiagnostico,
-        presentationUrl: '#',
-        presentationLabel: 'Link a presentación (Disponible tras la sesión)',
+        clientName: 'Estándar Artefact · Data Strategy & Roadmap',
+        presentationUrl: 'https://docs.google.com/presentation/d/1Uc_HcokTqLPr6RkhAo02CmYaB7osMeiXzppgjJbNaWA/edit?usp=sharing',
+        presentationLabel: 'Ver Presentación Guía Data Strategy (Valentina Gana)',
         speakers: [
           { name: 'Valentina Gana', photo: ASSETS.personas.valentinaGana },
           { name: 'Equipo de Apoyos', initials: 'AP' },
         ],
         keyPoints: [
           {
-            title: '1. Generación de RFI automatizada',
-            description: 'Construcción estructurada de cuestionarios RFI adaptados a la industria y dolores del cliente.',
+            title: '1. Evolución hacia la Modularidad',
+            description:
+              'Paso de una suite integrada probada en un proyecto Probono (ago–oct) hacia piezas modulares independientes (Skills, HTMLs y Templates) que eliminan fricciones en la adopción, facilitan el mantenimiento y permiten su reutilización.',
           },
           {
-            title: '2. Motor de Diagnóstico de Madurez',
-            description: 'Procesamiento estandarizado de hallazgos para evaluar dimensiones técnicas y de negocio.',
+            title: '2. Estructura de 5 Etapas (3 SteerCos y 6 Entregables)',
+            description:
+              'Etapa 0 Setup (Alcance, SoW, Toolkit IA) → Etapa 1 Alineamiento (C-Level, Business Programs, entrevistas y RFI) → Etapa 2 Diagnóstico AS-IS/TO-BE y brechas (SteerCo 1) → Etapa 3 Casos de Negocio e Impacto vs. Factibilidad (SteerCo 2) → Etapa 4 Roadmap, Gantt, Quick Wins y gobierno progresivo (Entrega final).',
           },
           {
-            title: '3. Entregable de Roadmap accionable',
-            description: 'Generación directa del roadmap de iniciativas priorizadas listo para presentar a stakeholders.',
+            title: '3. Aceleradores Clave por Fase',
+            description:
+              'Centralización de recursos destacando el SoW Automator (flujo agéntico que reduce el armado de 6 a 2 horas), la Gema de Contexto inicial y Benchmark, y plantillas/HTMLs para talleres de priorización y cálculo de casos de negocio.',
+          },
+        ],
+        demos: [
+          {
+            id: 'data-strategy-guide',
+            title: 'Guía del Consultor · Data Strategy & Roadmap (~12 Semanas)',
+            subtitle: '5 etapas estructuradas (3 SteerCos y 6 entregables) + SoW Automator (6h → 2h), Gema de Contexto y Templates HTML modulares.',
+            src: ASSETS.logosAndDemos.demoDataStrategy,
+            badge: 'Metodología Modular · Data Strategy',
           },
         ],
         accentColor: '#06B6D4',
+      },
+      {
+        id: '04-12-larrainvial-mdm',
+        date: '04/12',
+        monthLabel: 'DICIEMBRE 2026',
+        status: 'completed',
+        statusBadge: 'Realizada',
+        isCurrentMarkerAfter: true,
+        title: 'MDM en LarrainVial — José Guzmán',
+        subtitle: 'Acompañando al equipo técnico en búsqueda del valor en el core operacional (AGF y Corredora)',
+        summary:
+          'Construcción en 12 semanas de los habilitadores técnicos y organizacionales para los datos y la IA en el core operacional de LarrainVial (AGF y Corredora), logrando un alcance mayor al inicial gracias a la colaboración con el cliente y destrabando la aprobación formal del CEO al conectar la arquitectura técnica con 25 casos de uso de negocio.',
+        gif: ASSETS.gifs.dicDiagnostico,
+        clientName: 'LarrainVial (AGF & Corredora)',
+        presentationUrl: 'https://docs.google.com/presentation/d/1Uc_HcokTqLPr6RkhAo02CmYaB7osMeiXzppgjJbNaWA/edit?usp=sharing',
+        presentationLabel: 'Ver Presentación MDM en LarrainVial (José Guzmán)',
+        speakers: [
+          { name: 'José Guzmán', photo: ASSETS.personas.joseGuzman },
+        ],
+        keyPoints: [
+          {
+            title: '1. Resultados en 12 Semanas (Alcance Ampliado)',
+            description:
+              'Catálogo de datos (86 sistemas, ~5.000 campos y 600 conceptos FIBO/BIAN con 21 Data Owners y 37 Data Stewards bajo DAMA-DMBOK2), Modelo Maestro MDM 1.0 (+800 relaciones entre +200 entidades + Atlas/Lab de simulación) y Arquitectura híbrida con proyección de costos y Roadmap Fase 2.',
+          },
+          {
+            title: '2. Desafío Ejecutivo y Destrabe ("La Represa")',
+            description:
+              'Ante el cuestionamiento del CEO sobre el impacto diario (esperando reemplazar los sistemas core), se evitó el scope creep explicando la arquitectura como una "represa" (única fuente de verdad sobre los core actuales) y tangibilizando 25 casos de uso en 3 palancas: Reducir costos (9), Aumentar ingresos (5) y Mitigar riesgos (11), logrando aprobación formal tras 2 semanas de extensión.',
+          },
+          {
+            title: '3. Aprendizajes Clave',
+            description:
+              'Encontrar aliados de negocio y tecnología; traducir siempre el scope técnico a valor tangible; mantener flexibilidad ante cambios de foco del cliente; y ordenar los insumos generados para reutilizarlos en futuras propuestas.',
+          },
+        ],
+        demos: [
+          {
+            id: 'larrainvial-mdm-card',
+            title: 'MDM en LarrainVial · De Arquitectura Técnica a 25 Casos de Uso de Negocio',
+            subtitle: '86 sistemas catalogados, +800 relaciones en MDM 1.0, metáfora de "La Represa" y 25 casos de uso (9 Costos · 5 Ingresos · 11 Riesgos).',
+            src: ASSETS.logosAndDemos.demoLarrainVialMdm,
+            badge: 'Caso LarrainVial · MDM 1.0',
+          },
+        ],
+        accentColor: '#3B82F6',
       },
       {
         id: '08-01-bono',
@@ -2678,7 +2753,7 @@ const SpeakersSlide: React.FC = () => {
                 </span>
               </div>
 
-              <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5">
+              <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2.5">
                 {speakers.featuredPhotoSpeakers.map((sp, i) => {
                   const isSelected = selectedId === sp.id;
 
@@ -2693,7 +2768,7 @@ const SpeakersSlide: React.FC = () => {
                           soundManager.playPop();
                           setSelectedId(sp.id);
                         }}
-                        className={`col-span-2 sm:col-span-2 lg:col-span-4 rounded-2xl p-3 cursor-pointer transition-all flex flex-col items-center justify-between text-center border ${
+                        className={`col-span-2 sm:col-span-3 lg:col-span-4 rounded-2xl p-3 cursor-pointer transition-all flex flex-col items-center justify-between text-center border ${
                           isSelected
                             ? 'bg-[#E6007E]/25 border-[#E6007E] shadow-lg'
                             : 'bg-[#051336]/60 border-white/15 hover:bg-white/10'
@@ -2873,7 +2948,7 @@ const TimelineSlide: React.FC<TimelineSlideProps> = ({
         </div>
 
         {/* Dedicated Top Bar for "Hoy estamos acá" Marker so it NEVER overlaps any session card */}
-        <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-2 mb-3 pt-6 relative">
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-9 gap-2 mb-3 pt-6 relative">
           {timeline.sessions.map((session, idx) => {
             const isActive = idx === activeIndex;
             const isCompleted = session.status === 'completed';
@@ -2995,8 +3070,8 @@ const TimelineSlide: React.FC<TimelineSlideProps> = ({
                   </div>
                 </div>
 
-                {/* Client Logo Pill (if session has clientLogo) */}
-                {activeSession.clientLogo && (
+                {/* Client Logo Pill (if session has clientLogo or clientName) */}
+                {activeSession.clientLogo ? (
                   <div className="rounded-2xl bg-white p-2.5 border border-white/30 shadow-md flex items-center justify-between gap-3">
                     <span className="text-[10px] font-extrabold uppercase tracking-wider text-[#051336]/70 pl-1">
                       Cliente / Caso
@@ -3007,7 +3082,16 @@ const TimelineSlide: React.FC<TimelineSlideProps> = ({
                       className="h-8 sm:h-9 max-w-[150px] object-contain"
                     />
                   </div>
-                )}
+                ) : activeSession.clientName ? (
+                  <div className="rounded-2xl bg-[#051336]/80 p-2.5 border border-[#3B82F6]/35 shadow-md flex items-center justify-between gap-3">
+                    <span className="text-[10px] font-extrabold uppercase tracking-wider text-white/70 pl-1">
+                      Cliente / Caso
+                    </span>
+                    <span className="px-3 py-1 rounded-full text-xs font-extrabold text-white bg-gradient-to-r from-[#E6007E]/30 to-[#3B82F6]/30 border border-white/20">
+                      {activeSession.clientName}
+                    </span>
+                  </div>
+                ) : null}
 
                 {/* Speakers Block (All Circular Avatars without white borders!) */}
                 <div className="rounded-2xl bg-[#051336]/75 border border-white/15 p-3">
