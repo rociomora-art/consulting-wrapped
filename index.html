@@ -250,6 +250,8 @@ const ASSETS = {
     eneLevelup: 'assets/gifs/ene-levelup.gif',
     cierreParty: 'assets/gifs/cierre-party.gif',
     joseGuzman: 'assets/gifs/jose-guzman.gif',
+    hortifruit: 'assets/gifs/hortifruit.gif',
+    latam: 'assets/gifs/LATAM.gif',
   },
   drawings: {
     chapterGridIllustration: 'assets/Imagenes version dibujo/chapter grid (milo y joaco).jpeg',
@@ -992,7 +994,7 @@ const WRAPPED_DATA = {
         subtitle: 'Presentación del caso Hortifrut liderada por Sofía Valencia',
         summary:
           'Sesión programada para el 15/01 (aún no presentada): Sofía Valencia compartirá la experiencia, solución desarrollada y principales aprendizajes del proyecto en Hortifrut dentro del ciclo Pitch your project.',
-        gif: ASSETS.gifs.octCarozzi,
+        gif: ASSETS.gifs.hortifruit,
         clientName: 'Hortifrut',
         presentationUrl: '#',
         presentationLabel: 'Aún no se presenta (Programada para el 15/01)',
@@ -1058,7 +1060,7 @@ const WRAPPED_DATA = {
         subtitle: 'Presentación del caso LATAM liderada por Esteban Vega',
         summary:
           'Sesión programada para el 29/01 (aún no presentada): Esteban Vega presentará el caso de negocio, desarrollo técnico y aprendizajes clave del proyecto en LATAM Airlines dentro de Pitch your project.',
-        gif: ASSETS.gifs.cierreParty,
+        gif: ASSETS.gifs.latam,
         clientName: 'LATAM Airlines',
         presentationUrl: '#',
         presentationLabel: 'Aún no se presenta (Programada para el 29/01)',
@@ -2155,8 +2157,8 @@ const IntroSlide: React.FC<IntroSlideProps> = ({ onStart, onJumpToSlide }) => {
   const { intro } = WRAPPED_DATA;
 
   return (
-    <div className="w-full h-full flex flex-col items-center justify-center px-4 sm:px-8 py-3 overflow-y-auto">
-      <div className="max-w-5xl w-full mx-auto flex flex-col items-center text-center">
+    <div className="w-full h-full flex flex-col items-center justify-start px-4 sm:px-8 pt-3 pb-5 overflow-y-auto">
+      <div className="max-w-5xl w-full mx-auto my-auto flex flex-col items-center text-center">
         {/* Top Official Artefact Logo */}
         <motion.div
           initial={{ opacity: 0, y: -20 }}
@@ -2386,8 +2388,8 @@ const StatsSlide: React.FC = () => {
   } L ${coords[0].x} ${svgH - padBot} Z`;
 
   return (
-    <div className="w-full h-full flex flex-col justify-center px-3 sm:px-8 py-2 overflow-y-auto">
-      <div className="max-w-7xl w-full mx-auto">
+    <div className="w-full h-full flex flex-col justify-start px-3 sm:px-8 pt-3 pb-5 overflow-y-auto">
+      <div className="max-w-7xl w-full mx-auto my-auto">
         {/* Header with Rocket GIF */}
         <div className="flex flex-col md:flex-row items-center justify-between gap-3 mb-3">
           <motion.div
@@ -2707,10 +2709,10 @@ const SpeakersSlide: React.FC = () => {
   const [selectedId, setSelectedId] = useState<string>('equipo');
 
   return (
-    <div className="w-full h-full flex flex-col justify-center px-4 sm:px-8 py-2 overflow-y-auto">
-      <div className="max-w-7xl w-full mx-auto">
+    <div className="w-full h-full flex flex-col justify-start px-4 sm:px-8 pt-3 pb-5 overflow-y-auto">
+      <div className="max-w-7xl w-full mx-auto my-auto">
         {/* Top Header with Speakers.gif and microphone.gif */}
-        <div className="flex flex-col lg:flex-row items-center justify-between gap-3 mb-3.5">
+        <div className="flex flex-col lg:flex-row items-center justify-between gap-2.5 mb-2.5">
           <motion.div
             initial={{ opacity: 0, x: -20 }}
             animate={{ opacity: 1, x: 0 }}
@@ -3045,8 +3047,8 @@ const TimelineSlide: React.FC<TimelineSlideProps> = ({
   };
 
   return (
-    <div className="w-full h-full flex flex-col justify-center px-3 sm:px-6 py-2 overflow-y-auto">
-      <div className="max-w-7xl w-full mx-auto">
+    <div className="w-full h-full flex flex-col justify-start px-3 sm:px-6 pt-3 pb-5 overflow-y-auto">
+      <div className="max-w-7xl w-full mx-auto my-auto">
         {/* Header (No "Próximamente (TBD) / Disponible" pill on top right, and "Hoy estamos acá" elevated cleanly) */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-2 mb-2">
           <div>
@@ -3481,8 +3483,8 @@ const GridPlotTwistSlide: React.FC<GridPlotTwistSlideProps> = ({ onOpenLightbox 
   };
 
   return (
-    <div className="w-full h-full flex flex-col justify-center px-3 sm:px-8 py-2 overflow-y-auto">
-      <div className="max-w-7xl w-full mx-auto">
+    <div className="w-full h-full flex flex-col justify-start px-3 sm:px-8 pt-3 pb-5 overflow-y-auto">
+      <div className="max-w-7xl w-full mx-auto my-auto">
         {/* Header */}
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-3">
           <div>
@@ -3754,8 +3756,8 @@ const PlaylistSlide: React.FC = () => {
       : playlist.levels.filter((l) => l.tier === selectedTierFilter);
 
   return (
-    <div className="w-full h-full flex flex-col justify-center px-3 sm:px-8 py-2 overflow-y-auto">
-      <div className="max-w-7xl w-full mx-auto">
+    <div className="w-full h-full flex flex-col justify-start px-3 sm:px-8 pt-3 pb-5 overflow-y-auto">
+      <div className="max-w-7xl w-full mx-auto my-auto">
         {/* Top Header (Clean Music App Design - NO GIFs) */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-3 mb-4">
           <div>
@@ -4200,8 +4202,8 @@ const OutroAuraSlide: React.FC<OutroAuraSlideProps> = ({ onRestart }) => {
   };
 
   return (
-    <div className="w-full h-full flex flex-col justify-center px-3 sm:px-6 py-2 overflow-y-auto">
-      <div className="max-w-7xl w-full mx-auto">
+    <div className="w-full h-full flex flex-col justify-start px-3 sm:px-6 pt-3 pb-5 overflow-y-auto">
+      <div className="max-w-7xl w-full mx-auto my-auto">
         {/* Top Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-2 mb-3">
           <div>
@@ -4656,7 +4658,7 @@ const App: React.FC = () => {
       )}
 
       {/* Main Slide Stage */}
-      <main className="relative z-20 flex-1 w-full overflow-y-auto overflow-x-hidden flex items-center justify-center">
+      <main className="relative z-20 flex-1 min-h-0 w-full overflow-hidden flex flex-col">
         <AnimatePresence mode="wait" custom={direction}>
           <motion.div
             key={currentSlide}
@@ -4665,7 +4667,7 @@ const App: React.FC = () => {
             animate={{ opacity: 1, x: 0, scale: 1 }}
             exit={{ opacity: 0, x: direction > 0 ? -45 : 45, scale: 0.98 }}
             transition={{ duration: 0.32, ease: 'easeOut' }}
-            className="w-full h-full flex items-center justify-center"
+            className="w-full h-full min-h-0 flex flex-col"
           >
             {currentSlide === 0 && (
               <IntroSlide
