@@ -249,6 +249,7 @@ const ASSETS = {
     congrats: 'assets/gifs/congrats.gif',
     eneLevelup: 'assets/gifs/ene-levelup.gif',
     cierreParty: 'assets/gifs/cierre-party.gif',
+    joseGuzman: 'assets/gifs/jose-guzman.gif',
   },
   drawings: {
     chapterGridIllustration: 'assets/Imagenes version dibujo/chapter grid (milo y joaco).jpeg',
@@ -339,17 +340,17 @@ const WRAPPED_DATA = {
     counters: [
       {
         id: 'sessions',
-        value: 9,
+        value: 11,
         prefix: '',
         suffix: '',
         label: 'Sesiones de Chapter',
-        sublabel: 'Instancia quincenal dedicada al equipo de Consulting (Sep 2026 – Ene 2027)',
+        sublabel: 'Instancia dedicada al equipo de Consulting (Sep 2026 – Ene 2027)',
         accent: 'from-[#E6007E] to-[#8B5CF6]',
-        tags: ['6 Realizadas', '2 Próximamente (TBD)'],
+        tags: ['6 Realizadas (Sep–Dic)', '5 Próximamente (Dic–Ene)'],
       },
       {
         id: 'speakers',
-        value: 15,
+        value: 18,
         prefix: '+',
         suffix: '',
         label: 'Speakers & Equipo',
@@ -359,13 +360,13 @@ const WRAPPED_DATA = {
       },
       {
         id: 'cases',
-        value: 6,
+        value: 8,
         prefix: '',
         suffix: '',
         label: 'Pitch your project',
-        sublabel: 'Presentaciones de casos reales y herramientas tácticas en vivo al Chapter',
+        sublabel: 'Presentaciones de casos reales y herramientas tácticas al Chapter',
         accent: 'from-[#3B82F6] to-[#06B6D4]',
-        tags: ['1. Cencosud', '2. Carozzi', '3. Vibecoding', '4. Palacio de Hierro', '5. Data Strategy', '6. LarrainVial (MDM)'],
+        tags: ['Cencosud', 'Carozzi', 'Vibecoding', 'Palacio de Hierro', 'Data Strategy', 'LarrainVial', 'Hortifrut (15/01)', 'LATAM (29/01)'],
       },
       {
         id: 'evolution',
@@ -413,7 +414,7 @@ const WRAPPED_DATA = {
     },
     pitchBanner: {
       badge: 'Pitch your project',
-      projectsList: '1. Cencosud · 2. Carozzi · 3. Vibecoding · 4. Palacio de Hierro · 5. Data Strategy · 6. MDM en LarrainVial',
+      projectsList: '1. Cencosud · 2. Carozzi · 3. Vibecoding · 4. Palacio de Hierro · 5. Data Strategy · 6. LarrainVial · 7. Hortifrut (15/01) · 8. LATAM (29/01)',
     },
   },
 
@@ -490,8 +491,8 @@ const WRAPPED_DATA = {
       {
         id: 'joaquin-ruiz',
         name: 'Joaquín Ruíz',
-        role: 'Nuevo Consulting Grid 2027 & Bono',
-        sessionTag: '20/11 & 18/12 · Grid & Bono',
+        role: 'Grid 2027, Agentic Commerce & Bono',
+        sessionTag: '20/11, 18/12 & 08/01',
         photo: ASSETS.personas.joaquinRuiz,
       },
       {
@@ -526,6 +527,22 @@ const WRAPPED_DATA = {
     ] as SpeakerItem[],
     initialsSpeakers: [
       {
+        id: 'sofia-valencia',
+        name: 'Sofía Valencia',
+        initials: 'SV',
+        role: 'Pitch your project: Hortifrut',
+        sessionTag: '15/01 · Hortifrut (Próximamente)',
+        gradient: 'from-[#E6007E] to-[#8B5CF6]',
+      },
+      {
+        id: 'esteban-vega',
+        name: 'Esteban Vega',
+        initials: 'EV',
+        role: 'Pitch your project: LATAM',
+        sessionTag: '29/01 · LATAM (Próximamente)',
+        gradient: 'from-[#3B82F6] to-[#06B6D4]',
+      },
+      {
         id: 'people',
         name: 'People Team',
         initials: 'PP',
@@ -539,7 +556,7 @@ const WRAPPED_DATA = {
         initials: 'AP',
         role: 'Co-construcción Guía Data Strategy & Toolkit',
         sessionTag: '04/12 · Guía Data Strategy',
-        gradient: 'from-[#3B82F6] to-[#06B6D4]',
+        gradient: 'from-[#10B981] to-[#3B82F6]',
       },
     ] as SpeakerItem[],
   },
@@ -857,7 +874,7 @@ const WRAPPED_DATA = {
         subtitle: 'Acompañando al equipo técnico en búsqueda del valor en el core operacional (AGF y Corredora)',
         summary:
           'Construcción en 12 semanas de los habilitadores técnicos y organizacionales para los datos y la IA en el core operacional de LarrainVial (AGF y Corredora), logrando un alcance mayor al inicial gracias a la colaboración con el cliente y destrabando la aprobación formal del CEO al conectar la arquitectura técnica con 25 casos de uso de negocio.',
-        gif: ASSETS.gifs.dicDiagnostico,
+        gif: ASSETS.gifs.joseGuzman,
         clientName: 'LarrainVial (AGF & Corredora)',
         presentationUrl: 'https://docs.google.com/presentation/d/1OtUqqkXrzyKKbzNOZ9zQF9EUkB6X7zmRqIY6BcIVcRQ/edit?usp=sharing',
         presentationLabel: 'Ver Presentación MDM en LarrainVial (José Guzmán)',
@@ -893,58 +910,124 @@ const WRAPPED_DATA = {
         accentColor: '#3B82F6',
       },
       {
-        id: '18-12-bono',
+        id: '18-12-agentic-commerce',
         date: '18/12',
         monthLabel: 'DICIEMBRE 2026',
         status: 'tbd',
         statusBadge: 'Próximamente · 18/12',
-        title: 'Bono (Joaquín Ruíz)',
-        subtitle: 'Aclaración de bono con ejemplos claros y resolución de dudas',
+        title: 'Agentic Commerce (Joaquín Ruíz)',
+        subtitle: 'Tendencias, arquitectura y casos de uso de Agentic Commerce presentados por Joaquín Ruíz',
         summary:
-          'Sesión del 18/12: Joaquín Ruíz liderará una sesión práctica para despejar todas las dudas sobre el esquema de bonos mediante simulaciones y ejemplos claros.',
-        gif: ASSETS.gifs.confusedThinking,
+          'Sesión del 18/12 liderada por Joaquín Ruíz sobre Agentic Commerce: cómo los agentes autónomos están transformando la experiencia de compra, el descubrimiento de productos y la conversión en canales digitales y retail.',
+        gif: ASSETS.gifs.introSparkles,
         presentationUrl: 'https://docs.google.com/presentation/d/1OtUqqkXrzyKKbzNOZ9zQF9EUkB6X7zmRqIY6BcIVcRQ/edit?usp=sharing',
-        presentationLabel: 'Ver Presentación Bono (Joaquín Ruíz)',
+        presentationLabel: 'Ver Presentación Agentic Commerce (Joaquín Ruíz)',
         speakers: [
           { name: 'Joaquín Ruíz', photo: ASSETS.personas.joaquinRuiz },
         ],
         keyPoints: [
           {
+            title: '1. De E-Commerce tradicional a Agentic Commerce',
+            description: 'Evolución desde buscadores y filtros estáticos hacia asistentes y agentes conversacionales con capacidad de recomendación y ejecución.',
+          },
+          {
+            title: '2. Habilitadores Técnicos y de Datos',
+            description: 'Catálogos enriquecidos, capas semánticas de producto y protocolos de integración para agentes de compra.',
+          },
+          {
+            title: '3. Oportunidades para Clientes Artefact',
+            description: 'Aplicaciones concretas de Agentic Commerce en retail, consumo masivo y servicios financieros en LATAM.',
+          },
+        ],
+        accentColor: '#8B5CF6',
+      },
+      {
+        id: '08-01-bono',
+        date: '08/01',
+        monthLabel: 'ENERO 2027',
+        status: 'tbd',
+        statusBadge: 'Aún no se presenta · 08/01',
+        title: 'Bono (Guillaume & Joaquín Ruíz)',
+        subtitle: 'Detalle del esquema de bono con ejemplos claros y resolución de dudas (Sesión pendiente — aún no presentada)',
+        summary:
+          'Sesión programada para el 08/01 (aún no se presenta): Guillaume y Joaquín Ruíz revisarán en detalle el funcionamiento del bono mediante simulaciones prácticas, ejemplos claros por nivel y espacio abierto para resolver dudas del equipo.',
+        gif: ASSETS.gifs.confusedThinking,
+        presentationUrl: '#',
+        presentationLabel: 'Aún no se presenta (Programada para el 08/01)',
+        speakers: [
+          { name: 'Guillaume', photo: ASSETS.personas.guillaume },
+          { name: 'Joaquín Ruíz', photo: ASSETS.personas.joaquinRuiz },
+        ],
+        keyPoints: [
+          {
             title: '1. Resolución de dudas iniciales',
-            description: 'Espacio abierto para aclarar ponderaciones, métricas individuales y objetivos de compañía.',
+            description: 'Espacio abierto junto a Guillaume y Joaquín Ruíz para aclarar ponderaciones, métricas individuales y objetivos de compañía.',
           },
           {
-            title: '2. Simulación con ejemplos claros',
-            description: 'Casos prácticos numéricos por nivel para comprender el cálculo exacto del bono.',
+            title: '2. Simulación en detalle con ejemplos claros',
+            description: 'Casos prácticos numéricos por nivel para comprender paso a paso el cálculo del bono.',
           },
           {
-            title: '3. Alineación ciclo 2027',
-            description: 'Conexión directa entre el desempeño en el Consulting Grid y los incentivos anuales.',
+            title: '3. Alineación ciclo 2027 (Pendiente 08/01)',
+            description: 'Esta sesión aún no se ha realizado; se presentará el 08/01 conectando el Consulting Grid 2027 con el esquema de incentivos.',
           },
         ],
         bonusInteractive: {
           initialLabel: 'Fase 1: Dudas Iniciales',
           initialText: '¿Cómo pondera cada variable? ¿Qué pasa en cambios de nivel o sobrecumplimiento? Resolviendo todas las preguntas del equipo...',
           initialGif: ASSETS.gifs.confusedThinking,
-          revealedLabel: 'Fase 2: ¡Ejemplos Claros!',
-          revealedText: 'Con tablas comparativas y escenarios concretos presentados por Joaquín Ruíz, todo queda 100% claro y transparente.',
+          revealedLabel: 'Fase 2: ¡Ejemplos Claros! (08/01)',
+          revealedText: 'Con tablas comparativas y escenarios concretos presentados por Guillaume y Joaquín Ruíz el 08/01, todo quedará 100% claro.',
           revealedGif: ASSETS.gifs.congrats,
         },
         accentColor: '#10B981',
+      },
+      {
+        id: '15-01-hortifrut',
+        date: '15/01',
+        monthLabel: 'ENERO 2027',
+        status: 'tbd',
+        statusBadge: 'Próximamente · 15/01',
+        title: 'Pitch your project: Hortifrut',
+        subtitle: 'Presentación del caso Hortifrut liderada por Sofía Valencia',
+        summary:
+          'Sesión programada para el 15/01 (aún no presentada): Sofía Valencia compartirá la experiencia, solución desarrollada y principales aprendizajes del proyecto en Hortifrut dentro del ciclo Pitch your project.',
+        gif: ASSETS.gifs.octCarozzi,
+        clientName: 'Hortifrut',
+        presentationUrl: '#',
+        presentationLabel: 'Aún no se presenta (Programada para el 15/01)',
+        speakers: [
+          { name: 'Sofía Valencia', initials: 'SV' },
+        ],
+        keyPoints: [
+          {
+            title: '1. Contexto y desafío de negocio en Hortifrut',
+            description: 'Objetivos del proyecto, dolores abordados en el cliente y enfoque consultivo aplicado por el equipo.',
+          },
+          {
+            title: '2. Solución e implementación',
+            description: 'Arquitectura funcional, herramientas utilizadas y entregables clave co-construidos con los stakeholders.',
+          },
+          {
+            title: '3. Impacto y aprendizajes para el Chapter',
+            description: 'Buenas prácticas, lecciones aprendidas y activos reutilizables para futuros proyectos de Consulting.',
+          },
+        ],
+        accentColor: '#F59E0B',
       },
       {
         id: '22-01-path',
         date: '22/01',
         monthLabel: 'ENERO 2027',
         status: 'tbd',
-        statusBadge: 'Próximamente · TBD',
+        statusBadge: 'Próximamente · 22/01',
         title: 'Path del Consultor & Artefactory',
         subtitle: 'Carrera por nivel y capacitaciones técnicas (Camilo + People)',
         summary:
-          'Sesión programada (TBD): cierre del ciclo conectando el desarrollo de carrera por seniority con la malla oficial de academias y cursos en Artefactory.',
+          'Sesión programada para el 22/01 (TBD): conexión del desarrollo de carrera por seniority con la malla oficial de academias y cursos en Artefactory.',
         gif: ASSETS.gifs.eneLevelup,
         presentationUrl: '#',
-        presentationLabel: 'Link a presentación (Disponible tras la sesión)',
+        presentationLabel: 'Aún no se presenta (Programada para el 22/01)',
         speakers: [
           { name: 'Camilo', photo: ASSETS.personas.camilo },
           { name: 'People Team', initials: 'PP' },
@@ -964,6 +1047,39 @@ const WRAPPED_DATA = {
           },
         ],
         accentColor: '#E6007E',
+      },
+      {
+        id: '29-01-latam',
+        date: '29/01',
+        monthLabel: 'ENERO 2027',
+        status: 'tbd',
+        statusBadge: 'Próximamente · 29/01',
+        title: 'Pitch your project: LATAM',
+        subtitle: 'Presentación del caso LATAM liderada por Esteban Vega',
+        summary:
+          'Sesión programada para el 29/01 (aún no presentada): Esteban Vega presentará el caso de negocio, desarrollo técnico y aprendizajes clave del proyecto en LATAM Airlines dentro de Pitch your project.',
+        gif: ASSETS.gifs.cierreParty,
+        clientName: 'LATAM Airlines',
+        presentationUrl: '#',
+        presentationLabel: 'Aún no se presenta (Programada para el 29/01)',
+        speakers: [
+          { name: 'Esteban Vega', initials: 'EV' },
+        ],
+        keyPoints: [
+          {
+            title: '1. Desafío estratégico en LATAM',
+            description: 'Contexto operativo y comercial del proyecto y definición de objetivos junto al cliente.',
+          },
+          {
+            title: '2. Solución y ejecución consultiva',
+            description: 'Metodología de trabajo, herramientas implementadas y coordinación entre equipos de negocio y técnicos.',
+          },
+          {
+            title: '3. Resultados y aprendizajes clave',
+            description: 'Valor generado en el cliente y aprendizajes tácticos transferibles al resto del Chapter de Consulting.',
+          },
+        ],
+        accentColor: '#06B6D4',
       },
     ] as TimelineSession[],
   },
@@ -2948,7 +3064,7 @@ const TimelineSlide: React.FC<TimelineSlideProps> = ({
         </div>
 
         {/* Dedicated Top Bar for "Hoy estamos acá" Marker so it NEVER overlaps any session card */}
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-9 gap-2 mb-3 pt-6 relative">
+        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-x-2 gap-y-5 mb-3 pt-6 relative">
           {timeline.sessions.map((session, idx) => {
             const isActive = idx === activeIndex;
             const isCompleted = session.status === 'completed';
